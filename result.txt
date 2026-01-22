@@ -1,0 +1,112 @@
+0 - VkFFT FFT + iFFT C2C benchmark 1D batched in single precision
+VkFFT System: 3 8x16777216 Buffer: 1024 MB avg_time_per_step: 18.552 ms std_error: 0.154 num_iter: 12 benchmark: 56521 bandwidth: 215.6
+VkFFT System: 4 16x8388608 Buffer: 1024 MB avg_time_per_step: 18.632 ms std_error: 0.169 num_iter: 12 benchmark: 56277 bandwidth: 214.7
+VkFFT System: 5 32x4194304 Buffer: 1024 MB avg_time_per_step: 18.533 ms std_error: 0.043 num_iter: 12 benchmark: 56579 bandwidth: 215.8
+VkFFT System: 6 64x2097152 Buffer: 1024 MB avg_time_per_step: 18.611 ms std_error: 0.247 num_iter: 12 benchmark: 56341 bandwidth: 214.9
+VkFFT System: 7 128x1048576 Buffer: 1024 MB avg_time_per_step: 18.444 ms std_error: 0.054 num_iter: 12 benchmark: 56850 bandwidth: 216.9
+VkFFT System: 8 256x524288 Buffer: 1024 MB avg_time_per_step: 18.412 ms std_error: 0.030 num_iter: 12 benchmark: 56949 bandwidth: 217.2
+VkFFT System: 9 512x262144 Buffer: 1024 MB avg_time_per_step: 18.688 ms std_error: 0.173 num_iter: 12 benchmark: 56109 bandwidth: 214.0
+VkFFT System: 10 1024x131072 Buffer: 1024 MB avg_time_per_step: 18.729 ms std_error: 0.262 num_iter: 12 benchmark: 55985 bandwidth: 213.6
+VkFFT System: 11 2048x65536 Buffer: 1024 MB avg_time_per_step: 18.581 ms std_error: 0.334 num_iter: 12 benchmark: 56432 bandwidth: 215.3
+VkFFT System: 12 4096x32768 Buffer: 1024 MB avg_time_per_step: 18.356 ms std_error: 0.070 num_iter: 12 benchmark: 57123 bandwidth: 217.9
+VkFFT System: 13 8192x16384 Buffer: 1024 MB avg_time_per_step: 37.279 ms std_error: 0.360 num_iter: 12 benchmark: 28127 bandwidth: 214.6
+VkFFT System: 14 16384x8192 Buffer: 1024 MB avg_time_per_step: 36.920 ms std_error: 0.075 num_iter: 12 benchmark: 28401 bandwidth: 216.7
+VkFFT System: 15 32768x4096 Buffer: 1024 MB avg_time_per_step: 37.359 ms std_error: 0.435 num_iter: 12 benchmark: 28067 bandwidth: 214.1
+VkFFT System: 16 65536x2048 Buffer: 1024 MB avg_time_per_step: 37.076 ms std_error: 0.304 num_iter: 12 benchmark: 28281 bandwidth: 215.8
+VkFFT System: 17 131072x1024 Buffer: 1024 MB avg_time_per_step: 37.847 ms std_error: 0.379 num_iter: 12 benchmark: 27705 bandwidth: 211.4
+VkFFT System: 18 262144x512 Buffer: 1024 MB avg_time_per_step: 37.437 ms std_error: 0.280 num_iter: 12 benchmark: 28009 bandwidth: 213.7
+VkFFT System: 19 524288x256 Buffer: 1024 MB avg_time_per_step: 56.621 ms std_error: 0.515 num_iter: 12 benchmark: 18519 bandwidth: 211.9
+VkFFT System: 20 1048576x128 Buffer: 1024 MB avg_time_per_step: 66.088 ms std_error: 0.278 num_iter: 12 benchmark: 15866 bandwidth: 181.6
+VkFFT System: 21 2097152x64 Buffer: 1024 MB avg_time_per_step: 61.961 ms std_error: 0.260 num_iter: 12 benchmark: 16923 bandwidth: 193.7
+VkFFT System: 22 4194304x32 Buffer: 1024 MB avg_time_per_step: 62.862 ms std_error: 0.507 num_iter: 12 benchmark: 16680 bandwidth: 190.9
+VkFFT System: 23 8388608x16 Buffer: 1024 MB avg_time_per_step: 65.386 ms std_error: 0.216 num_iter: 12 benchmark: 16036 bandwidth: 183.5
+VkFFT System: 24 16777216x8 Buffer: 1024 MB avg_time_per_step: 74.366 ms std_error: 0.310 num_iter: 12 benchmark: 14100 bandwidth: 161.4
+VkFFT System: 25 33554432x4 Buffer: 1024 MB avg_time_per_step: 60.570 ms std_error: 0.190 num_iter: 12 benchmark: 17311 bandwidth: 198.1
+VkFFT System: 26 67108864x2 Buffer: 1024 MB avg_time_per_step: 57.467 ms std_error: 0.196 num_iter: 12 benchmark: 18246 bandwidth: 208.8
+VkFFT System: 27 134217728x1 Buffer: 1024 MB avg_time_per_step: 60.389 ms std_error: 0.124 num_iter: 12 benchmark: 17363 bandwidth: 198.7
+Benchmark score VkFFT: 35392
+Device name: Apple M4 Pro API:1.1.323
+0 - VkFFT FFT + iFFT C2C benchmark 1D batched in single precision
+VkFFT System: 3 8x16777216 Buffer: 1024 MB avg_time_per_step: 18.497 ms std_error: 0.161 num_iter: 12 benchmark: 56690 bandwidth: 216.3
+VkFFT System: 4 16x8388608 Buffer: 1024 MB avg_time_per_step: 18.696 ms std_error: 0.152 num_iter: 12 benchmark: 56084 bandwidth: 213.9
+VkFFT System: 5 32x4194304 Buffer: 1024 MB avg_time_per_step: 18.679 ms std_error: 0.024 num_iter: 12 benchmark: 56137 bandwidth: 214.1
+VkFFT System: 6 64x2097152 Buffer: 1024 MB avg_time_per_step: 18.898 ms std_error: 0.186 num_iter: 12 benchmark: 55485 bandwidth: 211.7
+VkFFT System: 7 128x1048576 Buffer: 1024 MB avg_time_per_step: 18.881 ms std_error: 0.333 num_iter: 12 benchmark: 55535 bandwidth: 211.9
+VkFFT System: 8 256x524288 Buffer: 1024 MB avg_time_per_step: 18.524 ms std_error: 0.019 num_iter: 12 benchmark: 56606 bandwidth: 215.9
+VkFFT System: 9 512x262144 Buffer: 1024 MB avg_time_per_step: 18.751 ms std_error: 0.213 num_iter: 12 benchmark: 55921 bandwidth: 213.3
+VkFFT System: 10 1024x131072 Buffer: 1024 MB avg_time_per_step: 18.760 ms std_error: 0.132 num_iter: 12 benchmark: 55892 bandwidth: 213.2
+VkFFT System: 11 2048x65536 Buffer: 1024 MB avg_time_per_step: 18.571 ms std_error: 0.078 num_iter: 12 benchmark: 56464 bandwidth: 215.4
+VkFFT System: 12 4096x32768 Buffer: 1024 MB avg_time_per_step: 18.714 ms std_error: 0.156 num_iter: 12 benchmark: 56033 bandwidth: 213.7
+VkFFT System: 13 8192x16384 Buffer: 1024 MB avg_time_per_step: 36.795 ms std_error: 0.081 num_iter: 12 benchmark: 28498 bandwidth: 217.4
+VkFFT System: 14 16384x8192 Buffer: 1024 MB avg_time_per_step: 36.849 ms std_error: 0.043 num_iter: 12 benchmark: 28455 bandwidth: 217.1
+VkFFT System: 15 32768x4096 Buffer: 1024 MB avg_time_per_step: 37.104 ms std_error: 0.164 num_iter: 12 benchmark: 28260 bandwidth: 215.6
+VkFFT System: 16 65536x2048 Buffer: 1024 MB avg_time_per_step: 37.004 ms std_error: 0.116 num_iter: 12 benchmark: 28337 bandwidth: 216.2
+VkFFT System: 17 131072x1024 Buffer: 1024 MB avg_time_per_step: 37.233 ms std_error: 0.278 num_iter: 12 benchmark: 28162 bandwidth: 214.9
+VkFFT System: 18 262144x512 Buffer: 1024 MB avg_time_per_step: 37.319 ms std_error: 0.196 num_iter: 12 benchmark: 28097 bandwidth: 214.4
+VkFFT System: 19 524288x256 Buffer: 1024 MB avg_time_per_step: 55.962 ms std_error: 0.332 num_iter: 12 benchmark: 18737 bandwidth: 214.4
+VkFFT System: 20 1048576x128 Buffer: 1024 MB avg_time_per_step: 65.776 ms std_error: 0.045 num_iter: 12 benchmark: 15941 bandwidth: 182.4
+VkFFT System: 21 2097152x64 Buffer: 1024 MB avg_time_per_step: 61.932 ms std_error: 0.342 num_iter: 12 benchmark: 16931 bandwidth: 193.8
+VkFFT System: 22 4194304x32 Buffer: 1024 MB avg_time_per_step: 62.414 ms std_error: 0.308 num_iter: 12 benchmark: 16800 bandwidth: 192.3
+VkFFT System: 23 8388608x16 Buffer: 1024 MB avg_time_per_step: 65.086 ms std_error: 0.168 num_iter: 12 benchmark: 16110 bandwidth: 184.4
+VkFFT System: 24 16777216x8 Buffer: 1024 MB avg_time_per_step: 73.994 ms std_error: 0.156 num_iter: 12 benchmark: 14171 bandwidth: 162.2
+VkFFT System: 25 33554432x4 Buffer: 1024 MB avg_time_per_step: 61.166 ms std_error: 0.273 num_iter: 12 benchmark: 17143 bandwidth: 196.2
+VkFFT System: 26 67108864x2 Buffer: 1024 MB avg_time_per_step: 57.784 ms std_error: 0.445 num_iter: 12 benchmark: 18146 bandwidth: 207.7
+VkFFT System: 27 134217728x1 Buffer: 1024 MB avg_time_per_step: 60.484 ms std_error: 0.229 num_iter: 12 benchmark: 17336 bandwidth: 198.4
+Benchmark score VkFFT: 35279
+Device name: Apple M4 Pro API:1.1.323
+0 - VkFFT FFT + iFFT C2C benchmark 1D batched in single precision
+VkFFT System: 3 8x16777216 Buffer: 1024 MB avg_time_per_step: 18.455 ms std_error: 0.126 num_iter: 12 benchmark: 56817 bandwidth: 216.7
+VkFFT System: 4 16x8388608 Buffer: 1024 MB avg_time_per_step: 18.745 ms std_error: 0.138 num_iter: 12 benchmark: 55939 bandwidth: 213.4
+VkFFT System: 5 32x4194304 Buffer: 1024 MB avg_time_per_step: 18.620 ms std_error: 0.032 num_iter: 12 benchmark: 56315 bandwidth: 214.8
+VkFFT System: 6 64x2097152 Buffer: 1024 MB avg_time_per_step: 18.607 ms std_error: 0.017 num_iter: 12 benchmark: 56353 bandwidth: 215.0
+VkFFT System: 7 128x1048576 Buffer: 1024 MB avg_time_per_step: 18.780 ms std_error: 0.252 num_iter: 12 benchmark: 55835 bandwidth: 213.0
+VkFFT System: 8 256x524288 Buffer: 1024 MB avg_time_per_step: 19.707 ms std_error: 0.337 num_iter: 12 benchmark: 53207 bandwidth: 203.0
+VkFFT System: 9 512x262144 Buffer: 1024 MB avg_time_per_step: 19.000 ms std_error: 0.655 num_iter: 12 benchmark: 55188 bandwidth: 210.5
+VkFFT System: 10 1024x131072 Buffer: 1024 MB avg_time_per_step: 19.100 ms std_error: 0.539 num_iter: 12 benchmark: 54899 bandwidth: 209.4
+VkFFT System: 11 2048x65536 Buffer: 1024 MB avg_time_per_step: 18.508 ms std_error: 0.200 num_iter: 12 benchmark: 56654 bandwidth: 216.1
+VkFFT System: 12 4096x32768 Buffer: 1024 MB avg_time_per_step: 18.369 ms std_error: 0.115 num_iter: 12 benchmark: 57085 bandwidth: 217.8
+VkFFT System: 13 8192x16384 Buffer: 1024 MB avg_time_per_step: 36.807 ms std_error: 0.212 num_iter: 12 benchmark: 28488 bandwidth: 217.4
+VkFFT System: 14 16384x8192 Buffer: 1024 MB avg_time_per_step: 36.677 ms std_error: 0.257 num_iter: 12 benchmark: 28589 bandwidth: 218.1
+VkFFT System: 15 32768x4096 Buffer: 1024 MB avg_time_per_step: 36.872 ms std_error: 0.153 num_iter: 12 benchmark: 28438 bandwidth: 217.0
+VkFFT System: 16 65536x2048 Buffer: 1024 MB avg_time_per_step: 36.885 ms std_error: 0.097 num_iter: 12 benchmark: 28428 bandwidth: 216.9
+VkFFT System: 17 131072x1024 Buffer: 1024 MB avg_time_per_step: 36.860 ms std_error: 0.152 num_iter: 12 benchmark: 28447 bandwidth: 217.0
+VkFFT System: 18 262144x512 Buffer: 1024 MB avg_time_per_step: 37.880 ms std_error: 0.182 num_iter: 12 benchmark: 27681 bandwidth: 211.2
+VkFFT System: 19 524288x256 Buffer: 1024 MB avg_time_per_step: 56.774 ms std_error: 0.101 num_iter: 12 benchmark: 18469 bandwidth: 211.4
+VkFFT System: 20 1048576x128 Buffer: 1024 MB avg_time_per_step: 65.727 ms std_error: 0.068 num_iter: 12 benchmark: 15953 bandwidth: 182.6
+VkFFT System: 21 2097152x64 Buffer: 1024 MB avg_time_per_step: 61.683 ms std_error: 0.084 num_iter: 12 benchmark: 16999 bandwidth: 194.5
+VkFFT System: 22 4194304x32 Buffer: 1024 MB avg_time_per_step: 62.245 ms std_error: 0.648 num_iter: 12 benchmark: 16845 bandwidth: 192.8
+VkFFT System: 23 8388608x16 Buffer: 1024 MB avg_time_per_step: 65.451 ms std_error: 0.141 num_iter: 12 benchmark: 16020 bandwidth: 183.3
+VkFFT System: 24 16777216x8 Buffer: 1024 MB avg_time_per_step: 74.612 ms std_error: 0.086 num_iter: 12 benchmark: 14053 bandwidth: 160.8
+VkFFT System: 25 33554432x4 Buffer: 1024 MB avg_time_per_step: 60.912 ms std_error: 0.148 num_iter: 12 benchmark: 17214 bandwidth: 197.0
+VkFFT System: 26 67108864x2 Buffer: 1024 MB avg_time_per_step: 58.153 ms std_error: 0.192 num_iter: 12 benchmark: 18031 bandwidth: 206.4
+VkFFT System: 27 134217728x1 Buffer: 1024 MB avg_time_per_step: 61.139 ms std_error: 0.162 num_iter: 12 benchmark: 17150 bandwidth: 196.3
+Benchmark score VkFFT: 35164
+Device name: Apple M4 Pro API:1.1.323
+0 - VkFFT FFT + iFFT C2C benchmark 1D batched in single precision
+VkFFT System: 3 8x16777216 Buffer: 1024 MB avg_time_per_step: 17.888 ms std_error: 0.202 num_iter: 12 benchmark: 58617 bandwidth: 223.6
+VkFFT System: 4 16x8388608 Buffer: 1024 MB avg_time_per_step: 17.818 ms std_error: 0.299 num_iter: 12 benchmark: 58849 bandwidth: 224.5
+VkFFT System: 5 32x4194304 Buffer: 1024 MB avg_time_per_step: 17.582 ms std_error: 0.073 num_iter: 12 benchmark: 59640 bandwidth: 227.5
+VkFFT System: 6 64x2097152 Buffer: 1024 MB avg_time_per_step: 17.722 ms std_error: 0.044 num_iter: 12 benchmark: 59168 bandwidth: 225.7
+VkFFT System: 7 128x1048576 Buffer: 1024 MB avg_time_per_step: 17.670 ms std_error: 0.277 num_iter: 12 benchmark: 59343 bandwidth: 226.4
+VkFFT System: 8 256x524288 Buffer: 1024 MB avg_time_per_step: 17.643 ms std_error: 0.169 num_iter: 12 benchmark: 59433 bandwidth: 226.7
+VkFFT System: 9 512x262144 Buffer: 1024 MB avg_time_per_step: 17.526 ms std_error: 0.134 num_iter: 12 benchmark: 59828 bandwidth: 228.2
+VkFFT System: 10 1024x131072 Buffer: 1024 MB avg_time_per_step: 17.605 ms std_error: 0.247 num_iter: 12 benchmark: 59561 bandwidth: 227.2
+VkFFT System: 11 2048x65536 Buffer: 1024 MB avg_time_per_step: 17.785 ms std_error: 0.297 num_iter: 12 benchmark: 58959 bandwidth: 224.9
+VkFFT System: 12 4096x32768 Buffer: 1024 MB avg_time_per_step: 17.507 ms std_error: 0.117 num_iter: 12 benchmark: 59896 bandwidth: 228.5
+VkFFT System: 13 8192x16384 Buffer: 1024 MB avg_time_per_step: 35.123 ms std_error: 0.192 num_iter: 12 benchmark: 29854 bandwidth: 227.8
+VkFFT System: 14 16384x8192 Buffer: 1024 MB avg_time_per_step: 35.194 ms std_error: 0.331 num_iter: 12 benchmark: 29793 bandwidth: 227.3
+VkFFT System: 15 32768x4096 Buffer: 1024 MB avg_time_per_step: 35.498 ms std_error: 0.130 num_iter: 12 benchmark: 29539 bandwidth: 225.4
+VkFFT System: 16 65536x2048 Buffer: 1024 MB avg_time_per_step: 35.536 ms std_error: 0.154 num_iter: 12 benchmark: 29507 bandwidth: 225.1
+VkFFT System: 17 131072x1024 Buffer: 1024 MB avg_time_per_step: 35.454 ms std_error: 0.114 num_iter: 12 benchmark: 29575 bandwidth: 225.6
+VkFFT System: 18 262144x512 Buffer: 1024 MB avg_time_per_step: 35.712 ms std_error: 0.159 num_iter: 12 benchmark: 29362 bandwidth: 224.0
+VkFFT System: 19 524288x256 Buffer: 1024 MB avg_time_per_step: 53.564 ms std_error: 0.201 num_iter: 12 benchmark: 19576 bandwidth: 224.0
+VkFFT System: 20 1048576x128 Buffer: 1024 MB avg_time_per_step: 63.793 ms std_error: 0.080 num_iter: 12 benchmark: 16437 bandwidth: 188.1
+VkFFT System: 21 2097152x64 Buffer: 1024 MB avg_time_per_step: 59.320 ms std_error: 0.046 num_iter: 12 benchmark: 17676 bandwidth: 202.3
+VkFFT System: 22 4194304x32 Buffer: 1024 MB avg_time_per_step: 60.363 ms std_error: 0.504 num_iter: 12 benchmark: 17371 bandwidth: 198.8
+VkFFT System: 23 8388608x16 Buffer: 1024 MB avg_time_per_step: 63.272 ms std_error: 0.080 num_iter: 12 benchmark: 16572 bandwidth: 189.7
+VkFFT System: 24 16777216x8 Buffer: 1024 MB avg_time_per_step: 71.906 ms std_error: 0.107 num_iter: 12 benchmark: 14582 bandwidth: 166.9
+VkFFT System: 25 33554432x4 Buffer: 1024 MB avg_time_per_step: 58.385 ms std_error: 0.221 num_iter: 12 benchmark: 17959 bandwidth: 205.5
+VkFFT System: 26 67108864x2 Buffer: 1024 MB avg_time_per_step: 54.799 ms std_error: 0.137 num_iter: 12 benchmark: 19134 bandwidth: 219.0
+VkFFT System: 27 134217728x1 Buffer: 1024 MB avg_time_per_step: 57.861 ms std_error: 0.049 num_iter: 12 benchmark: 18122 bandwidth: 207.4
+Benchmark score VkFFT: 37134
+Device name: Apple M4 Pro API:1.1.323

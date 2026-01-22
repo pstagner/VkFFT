@@ -111,6 +111,7 @@ if(${VKFFT_BACKEND} EQUAL 0)
 	FetchContent_Declare(
 		glslang-master
 		GIT_REPOSITORY https://github.com/KhronosGroup/glslang
+		GIT_TAG 11.10.0
 		SOURCE_DIR ${CMAKE_CURRENT_SOURCE_DIR}/glslang-master
 	)
 	FetchContent_GetProperties(glslang-master)

@@ -108,6 +108,9 @@ std::vector<const char*> getRequiredExtensions(VkGPU* vkGPU, uint64_t sample_id)
 	if (vkGPU->enableValidationLayers) {
 		extensions.push_back(VK_EXT_DEBUG_UTILS_EXTENSION_NAME);
 	}
+#if defined(__APPLE__) && defined(VK_KHR_PORTABILITY_ENUMERATION_EXTENSION_NAME)
+	extensions.push_back(VK_KHR_PORTABILITY_ENUMERATION_EXTENSION_NAME);
+#endif
 	switch (sample_id) {
 #if (VK_API_VERSION>10)
 	case 2: case 102:
@@ -151,6 +154,9 @@ VkResult createInstance(VkGPU* vkGPU, uint64_t sample_id) {
 	auto extensions = getRequiredExtensions(vkGPU, sample_id);
 	createInfo.enabledExtensionCount = (uint32_t)(extensions.size());
 	createInfo.ppEnabledExtensionNames = extensions.data();
+#if defined(__APPLE__) && defined(VK_KHR_PORTABILITY_ENUMERATION_EXTENSION_NAME)
+	createInfo.flags |= VK_INSTANCE_CREATE_ENUMERATE_PORTABILITY_BIT_KHR;
+#endif
 
 	VkDebugUtilsMessengerCreateInfoEXT debugCreateInfo = { VK_STRUCTURE_TYPE_DEBUG_UTILS_MESSENGER_CREATE_INFO_EXT };
 	if (vkGPU->enableValidationLayers) {
@@ -451,9 +457,15 @@ VkFFTResult devices_list() {
 	VkInstanceCreateInfo createInfo = { VK_STRUCTURE_TYPE_INSTANCE_CREATE_INFO };
 	createInfo.flags = 0;
 	createInfo.pApplicationInfo = NULL;
+	std::vector<const char*> extensions;
+#if defined(__APPLE__) && defined(VK_KHR_PORTABILITY_ENUMERATION_EXTENSION_NAME)
+	extensions.push_back(VK_KHR_PORTABILITY_ENUMERATION_EXTENSION_NAME);
+	createInfo.flags |= VK_INSTANCE_CREATE_ENUMERATE_PORTABILITY_BIT_KHR;
+#endif
 	VkDebugUtilsMessengerCreateInfoEXT debugCreateInfo = { VK_STRUCTURE_TYPE_DEBUG_UTILS_MESSENGER_CREATE_INFO_EXT };
 	createInfo.enabledLayerCount = 0;
-	createInfo.enabledExtensionCount = 0;
+	createInfo.enabledExtensionCount = (uint32_t)extensions.size();
+	createInfo.ppEnabledExtensionNames = extensions.data();
 	createInfo.pNext = NULL;
 	res = vkCreateInstance(&createInfo, NULL, &local_instance);
 	if (res != VK_SUCCESS) return VKFFT_ERROR_FAILED_TO_CREATE_INSTANCE;
